@@ -1,0 +1,4 @@
+# This file is used to specify attributes for files in the repository.
+# In this case, we are specifying that all Jupyter Notebook files (.ipynb) should 
+# be filtered to strip their output before being committed to the repository.
+*.ipynb filter=strip-notebook-output
