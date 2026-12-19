@@ -4,3 +4,6 @@ poetry.lock
 data/
 # Windows download metadata
 *:Zone.Identifier
+
+# Embeddings and pseudo-labels written by notebook 1
+features/
