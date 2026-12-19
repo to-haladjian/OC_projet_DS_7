@@ -81,9 +81,9 @@ puis annotation ciblée (active learning) des ~5 000 images les plus incertaines
 
 | Fichier | Contenu |
 |---|---|
-| `Haladjian_Thomas-Oshagan_1_Notebook_032026.ipynb` | Exploration, extraction des embeddings, clustering, pseudo-labels |
-| `Haladjian_Thomas-Oshagan_2_Notebook_032026.ipynb` | Classification : supervisé, pseudo-labels seuls, pseudo-labels puis fine-tuning |
-| `Haladjian_Thomas-Oshagan_3_Presentation_032026.pptx` | Support de présentation |
+| `1_exploration_clustering.ipynb` | Exploration, extraction des embeddings, clustering, pseudo-labels |
+| `2_classification.ipynb` | Classification : supervisé, pseudo-labels seuls, pseudo-labels puis fine-tuning |
+| `presentation.pptx` | Support de présentation |
 
 Les notebooks sont enregistrés avec leurs sorties : les graphiques et résultats se
 lisent directement sur GitHub.
